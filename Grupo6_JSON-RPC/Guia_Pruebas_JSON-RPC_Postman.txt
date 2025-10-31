@@ -1,0 +1,23 @@
+-- Agregar Usuario
+{
+    "jsonrpc": "2.0",
+    "method": "insertar_usuario",
+    "params": ["alexander", 21],
+    "id": 3
+}
+
+-- Ver todos los Usuarios
+{
+    "jsonrpc": "2.0",
+    "method": "insertar_usuario",
+    "params": ["alexander", 21],
+    "id": 3
+}
+
+-- Eliminar Usuario
+{
+    "jsonrpc": "2.0",
+    "method": "eliminar_usuario",
+    "params": [2],
+    "id": ""
+}

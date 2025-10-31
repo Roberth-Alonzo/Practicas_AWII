@@ -1,0 +1,11 @@
+-- Agregar Cliente
+<cliente>
+    <nombre>Alexander Pinargote</nombre>
+    <correo>alexander@gmail.com</correo>
+</cliente>
+
+-- Actualizar Estudiante
+<cliente>
+    <nombre>Roberth Actulizado</nombre>
+    <correo>roberth.alonzo.2004@gmail.com</correo>
+</cliente>

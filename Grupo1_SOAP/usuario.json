@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombre": "Roberth Pinargote",
+    "email": "roberth.pinargote.2004@gmail.com",
+    "edad": 21
+  },
+  {
+    "id": 3,
+    "nombre": "Jean Cede\u00f1o",
+    "email": "jeancedeno@gmail.com",
+    "edad": 21
+  },
+  {
+    "id": 4,
+    "nombre": "Nathaly Holguin",
+    "email": "nathalyholguin@gmail.com",
+    "edad": 22
+  },
+  {
+    "id": 5,
+    "nombre": "Isaac Zamora",
+    "email": "isaaczamora@gmail.com",
+    "edad": 22
+  },
+  {
+    "id": 6,
+    "nombre": "Aldo Barberan",
+    "email": "aldobarberan@gmail.com",
+    "edad": 21
+  }
+]

@@ -1,0 +1,11 @@
+-- Agregar Producto
+{
+  "Name": "NEED FOR SPEED: RIVALS",
+  "Price": 9.99
+}
+
+-- Actualizar Producto
+{
+    "Name": "GOD OF WAR ACTUALIZADO",
+    "Price": 24.99
+}

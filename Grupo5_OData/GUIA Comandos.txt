@@ -1,0 +1,36 @@
+TENER INSTALADO EL .NET
+
+INSTALADOR:
+
+https://dotnet.microsoft.com/es-es/download/dotnet/thank-you/sdk-8.0.121-windows-x64-installer
+
+VERIFICAR SI ESTA INSTALADO EN CASO DE TENERLO U/O COMPROBAR SI ESTÁ
+
+poner el comando en el cmd:
+dotnet --info
+
+
+visual estudio extension
+
+c# Dev kit
+
+
+terminal : dotnet new webapi -n ODataEjem
+
+Dentro del proyecto de la Terminal para descargar dependencias y conectividad son postgre:
+
+dotnet add package Microsoft.AspNetCore.OData
+dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+
+SQL/Migraciones
+
+dotnet tool install --global dotnet-ef
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+
+Correo el proyecto 
+
+dotnet run
+

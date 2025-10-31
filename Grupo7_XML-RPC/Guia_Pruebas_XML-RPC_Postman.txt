@@ -1,0 +1,72 @@
+-- Agregar Usuario
+<?xml version="1.0"?>
+<methodCall>
+    <methodName>AddUser</methodName>
+    <params>
+        <param>
+            <value>
+                <string>kristi@gmail.com</string>
+            </value>
+        </param>
+        <param>
+            <value>
+                <string>R_Kristi</string>
+            </value>
+        </param>
+    </params>
+</methodCall>
+
+-- Ver un Usuario por id
+<?xml version="1.0"?>
+<methodCall>
+    <methodName>getUserById</methodName>
+    <params>
+        <param>
+            <value>
+                <int>3</int>
+            </value>
+        </param>
+    </params>
+</methodCall>
+
+-- Ver todos los Usuarios
+<?xml version="1.0"?>
+<methodCall>
+    <methodName>getUsers</methodName>
+</methodCall>
+
+-- Eliminar Usuario
+<?xml version="1.0"?>
+<methodCall>
+    <methodName>DeleteUser</methodName>
+    <params>
+        <param>
+            <value>
+                <int>2</int>
+            </value>
+        </param>
+    </params>
+</methodCall>
+
+-- Actualizar Usuario
+<?xml version="1.0"?>
+<methodCall>
+    <methodName>UpdateUser</methodName>
+    <params>
+        <param>
+            <value>
+                <int>3</int>
+            </value>
+        </param>
+        <param>
+            <value>
+                <string>kristi007@gmail.com</string>
+            </value>
+        </param>
+        <param>
+            <value>
+                <string>Kristi</string>
+            </value>
+        </param>
+    </params>
+</methodCall>

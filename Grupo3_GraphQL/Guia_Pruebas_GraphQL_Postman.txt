@@ -1,0 +1,47 @@
+-- Agregar Estudiante
+{
+    "query": "mutation CrearEstudiante($input: EstudianteInput!) {crearEstudiante(input: $input) { id nombre carrera promedio email } }",
+    "variables": {
+        "input": {
+            "nombre": "Miguel",
+            "carrera": "TI",
+            "promedio": 10,
+            "email": "angel@gmail.com"
+        }
+    }
+}
+-- Agregar Beca
+{
+    "query": "mutation CrearBeca($nombre: String!, $monto: Int!, $promedio:Float!) { crearBeca(nombre: $nombre, monto: $monto, requisitoPromedio:$promedio) { id nombre monto requisitoPromedio } }",
+    "variables": {
+        "nombre": "Beca Deportiva",
+        "monto": 800,
+        "promedio": 7.5
+    }
+}
+
+-- Actualizar Estudiante
+{
+    "query": "mutation Actualizar($id: ID!, $nombre: String!, $promedio: Float!,$email: String!) { actualizarEstudiante(input: { id: $id, nombre: $nombre,promedio: $promedio, email: $email }) { id nombre promedio email } }",
+    "variables": {
+        "id": "1",
+        "nombre": "Miguel Actualizado",
+        "promedio": 9.5,
+        "email": "miguel.nuevo@uleam.edu"
+    }
+}
+
+-- Actualizar Beca
+{
+    "query": "mutation { actualizarBeca(input: { id: \"B1\", monto: 600, requisitoPromedio: 9.5 }) { id nombre monto requisitoPromedio } }"
+}
+
+-- Eliminar Estudiante
+{
+    "query": "mutation { eliminarEstudiante(id: \"1\") }"
+}
+
+-- Eliminar Beca
+{
+    "query": "mutation { eliminarBeca(id: \"1\") }"
+}
